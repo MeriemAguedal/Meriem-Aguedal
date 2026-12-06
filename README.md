@@ -5,7 +5,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:21102E,40:7545A6,100:E7B9E8&height=200&section=header&text=Meriem's%20Space&fontSize=48&fontColor=F2D7FF&fontAlignY=38&desc=where%20creativity%20meets%20code%20%E2%9C%A7&descAlignY=60&descSize=16"/>
 
-<h2>୨୧ Hello, World! I'm Meriem ♡</h2>
+<h2>୨୧ Hello, It's Meriem ♡</h2>
 
 <p>
   <b>Computer Science Student | Creative Developer | Artist</b>
