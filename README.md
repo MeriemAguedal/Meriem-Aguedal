@@ -5,7 +5,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:21102E,40:7545A6,100:E7B9E8&height=200&section=header&text=Meriem's%20Space&fontSize=48&fontColor=F2D7FF&fontAlignY=38&desc=where%20creativity%20meets%20code%20%E2%9C%A7&descAlignY=60&descSize=16"/>
 
-<h2>୨୧ Hello, It's Meriem ♡</h2>
+<h2>୨୧ Hello, World! I'm Meriem ♡</h2>
 
 <p>
   <b>Computer Science Student | Creative Developer | Artist</b>
@@ -55,7 +55,6 @@
 ---
 
 <!-- ========== DEVELOPMENT ========== -->
-
 
 <h2>✧ Technologies & Tools</h2>
 
@@ -162,13 +161,15 @@ Creating my own AI agents, experimenting with their capabilities and having fun 
 </td>
 <td width="50%">
 
-<h3>💡 More Ideas Coming...</h3>
+<h3>🔐 Cybersecurity Projects</h3>
 
-Always brainstorming, experimenting and finding new things to build.
+Exploring the world of cybersecurity through practical experiments and independent projects. More security-focused ideas and projects are coming soon!
 
 <br/>
 
-<b>Focus:</b> Creativity & Exploration
+<b>Focus:</b> Cybersecurity & Web Security
+
+<b>Status:</b> Learning & Projects Coming Soon ✨
 
 </td>
 </tr>
@@ -189,6 +190,7 @@ Always brainstorming, experimenting and finding new things to build.
 - Practicing programming and problem solving.
 - Exploring creative UI/UX design.
 - Building personal and university projects.
+- Learning more about website security and secure development.
 
 ---
 
@@ -198,13 +200,13 @@ Always brainstorming, experimenting and finding new things to build.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=meriemaguedalSpace&show_icons=true&hide_border=true&bg_color=21102E&title_color=E9C9FF&icon_color=D8A5FF&text_color=E8DDF2"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MeriemAguedal&show_icons=true&hide_border=true&bg_color=21102E&title_color=E9C9FF&icon_color=D8A5FF&text_color=E8DDF2"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meriemaguedalSpace&layout=compact&hide_border=true&bg_color=21102E&title_color=E9C9FF&text_color=E8DDF2"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MeriemAguedal&layout=compact&hide_border=true&bg_color=21102E&title_color=E9C9FF&text_color=E8DDF2"/>
 
 <br/><br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=meriemaguedalSpace&theme=midnight-purple&hide_border=true&background=21102E&ring=D8A5FF&fire=E7B9E8&currStreakLabel=E9C9FF"/>
+<img width="65%" src="https://streak-stats.demolab.com?user=MeriemAguedal&theme=midnight-purple&hide_border=true&background=21102E&ring=D8A5FF&fire=E7B9E8&currStreakLabel=E9C9FF"/>
 
 </div>
 
